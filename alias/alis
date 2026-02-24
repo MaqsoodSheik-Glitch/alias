@@ -8,4 +8,5 @@ cm = commit
 lg = log --oneline
 last = log -1 HEAD
 unstage = reset HEAD --
- 
+ubstitution: When you type the alias name and press Enter, the shell (like Bash or Zsh) replaces the alias with its full definition before executing the command.
+Syntax: The basic syntax for creating an alias is alias name='command'. For example, alias ll='ls -Flas' creates a shortcut ll for the detailed ls command. 
