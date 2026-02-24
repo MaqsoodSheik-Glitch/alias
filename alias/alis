@@ -9,4 +9,6 @@ lg = log --oneline
 last = log -1 HEAD
 unstage = reset HEAD --
 ubstitution: When you type the alias name and press Enter, the shell (like Bash or Zsh) replaces the alias with its full definition before executing the command.
-Syntax: The basic syntax for creating an alias is alias name='command'. For example, alias ll='ls -Flas' creates a shortcut ll for the detailed ls command. 
+Syntax: The basic syntax for creating an alias is alias name='command'. For example, alias ll='ls -Flas' creates a shortcut ll for the detailed ls command.
+Temporary aliases are created directly in the terminal and only last for the current shell session.
+Permanent aliases are defined in shell configuration files like ~/.bashrc or ~/.bash_aliases. These aliases persist across sessions and are loaded every time a new terminal is opened. You typically need to run source ~/.bashrc or open a new terminal for permanent aliases to take effect immediately. 
